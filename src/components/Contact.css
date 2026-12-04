@@ -26,18 +26,20 @@
     margin-top: 3rem;
     display: flex;
     justify-content: center;
-    gap: 1.5rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
 }
 
 .social-links a {
-    width: 45px;
-    height: 45px;
-    display: flex;
+    min-height: 45px;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
     background: rgba(255, 255, 255, 0.05);
-    border-radius: 50%;
-    font-size: 1.2rem;
+    border-radius: 999px;
+    font-size: 1rem;
     transition: var(--transition);
 }
 
