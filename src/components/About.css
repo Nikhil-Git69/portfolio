@@ -30,7 +30,7 @@
 }
 
 .skill-tag:hover {
-    background: var(--primary-color);
+    background: var(--primary-fill);
     border-color: var(--primary-color);
     transform: translateY(-2px);
 }

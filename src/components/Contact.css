@@ -44,6 +44,6 @@
 }
 
 .social-links a:hover {
-    background: var(--primary-color);
+    background: var(--primary-fill);
     transform: translateY(-3px);
 }

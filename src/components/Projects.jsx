@@ -20,7 +20,7 @@ export default function Projects() {
       techStack: ["JavaScript", "React", "Node.js", "Express"],
       githubLink: "https://github.com/Nikhil-Git69/quickserve_backend",
       liveLink: "#",
-      gradient: "linear-gradient(45deg, #1f1c2c, #928dab)"
+      gradient: "linear-gradient(45deg, #271417, #a95b63)"
     },
     {
       id: 3,
