@@ -111,12 +111,26 @@
         padding-top: 120px;
     }
     
+    .subtitle {
+        max-width: none;
+    }
+
     .hero-actions {
+        flex-wrap: wrap;
         justify-content: center;
     }
     
     .hero-graphic {
-        margin-top: 3rem;
+        flex: none;
+        width: 100%;
+        max-width: 480px;
         height: 300px;
+        margin-top: 3rem;
+    }
+
+    .glass-orb {
+        width: min(65%, 300px);
+        height: auto;
+        aspect-ratio: 1;
     }
 }

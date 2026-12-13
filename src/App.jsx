@@ -47,7 +47,7 @@ function App() {
         <Contact />
       </main>
       <footer className="footer" style={{ padding: '2rem 5%', textAlign: 'center', color: 'var(--text-secondary)', fontSize: '0.9rem', borderTop: '1px solid var(--surface-border)' }}>
-        <p>&copy; {new Date().getFullYear()} Nikhil Nagarkoti. Built with React & TailwindCSS.</p>
+        <p>&copy; {new Date().getFullYear()} Nikhil Nagarkoti.</p>
       </footer>
     </>
   );

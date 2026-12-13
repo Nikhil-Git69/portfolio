@@ -43,6 +43,7 @@ Reset & Base Styles
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
 }
 
 body {
@@ -154,8 +155,8 @@ Animations
 }
 
 @media (max-width: 768px) {
-    .nav-links {
-        display: none;
+    html {
+        scroll-padding-top: 6rem;
     }
     * {
         cursor: auto;
