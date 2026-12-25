@@ -1,49 +1,68 @@
-.contact {
-    padding: 8rem 5%;
-    display: flex;
-    justify-content: center;
+.contact-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 5vw, 3.5rem);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  align-items: start;
 }
 
-.contact-box {
-    text-align: center;
-    padding: 4rem clamp(1rem, 5vw, 2rem);
-    max-width: 700px;
-    width: 100%;
+.contact-copy h3 {
+  font-size: clamp(1.35rem, 3vw, 1.75rem);
+  margin-bottom: 0.75rem;
 }
 
-.contact-box h2 {
-    font-size: clamp(1.75rem, 6vw, 2.5rem);
-    margin-bottom: 1rem;
+.contact-copy p {
+  color: var(--text-secondary);
+  font-size: 0.975rem;
+  max-width: 48ch;
+  margin-bottom: 1.5rem;
 }
 
-.contact-box p {
-    color: var(--text-secondary);
-    margin-bottom: 2.5rem;
-    font-size: 1.1rem;
+.contact-email {
+  max-width: 100%;
+  word-break: break-word;
+}
+
+.contact-links-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 0.85rem;
 }
 
 .social-links {
-    margin-top: 3rem;
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
 }
 
 .social-links a {
-    min-height: 45px;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    padding: 0.5rem 1rem;
-    background: rgba(255, 255, 255, 0.05);
-    border-radius: 999px;
-    font-size: 1rem;
-    transition: var(--transition);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 0.925rem;
+  color: var(--text-primary);
+  transition: border-color var(--transition), color var(--transition);
 }
 
 .social-links a:hover {
-    background: var(--primary-fill);
-    transform: translateY(-3px);
+  border-color: var(--accent-bright);
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .contact-panel {
+    grid-template-columns: 1fr;
+  }
 }
